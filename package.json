@@ -1,0 +1,22 @@
+{
+  "name": "agent-revshare",
+  "version": "0.1.0",
+  "description": "Automatic revenue splitting for multi-agent workflows",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc --emitDeclarationOnly && tsup src/index.ts --format cjs,esm --no-dts",
+    "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
+    "demo": "tsx demo/multi-agent-workflow.ts",
+    "record": "./RECORD_DEMO.sh"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "tsup": "^8.0.0",
+    "tsx": "^4.7.0"
+  },
+  "keywords": ["agent", "revenue-share", "multi-agent", "beep", "payments"],
+  "license": "MIT"
+}
